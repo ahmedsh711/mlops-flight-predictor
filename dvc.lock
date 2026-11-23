@@ -42,7 +42,7 @@ stages:
     outs:
     - path: models/model_info.json
       hash: md5
-      md5: 56380830dd2d4800c46ea14e98058a96
+      md5: 4bc528de039e6a25fe32a7656d8c6394
       size: 1424
     - path: models/pipeline.joblib
       hash: md5
@@ -70,5 +70,5 @@ stages:
     outs:
     - path: models/xgb_model.onnx
       hash: md5
-      md5: a306b6b7775b985a407f1d3362dd3dec
+      md5: 214ca4189b55471617eddec606af9d20
       size: 1052443
